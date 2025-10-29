@@ -1,0 +1,261 @@
+@import url(https://fonts.googleapis.com/css?family=Days+One:regular);
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: "Days One";
+}
+
+video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    user-select: none;
+    width: 100%;
+    overflow: hidden;
+}
+
+body {
+    width: 100%;
+}
+
+nav {
+    width: 80%;
+    height: 80px;
+    margin: 0 auto;
+    margin-top: 20px;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(20px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 20px;
+}
+
+nav h1 {
+    font-size: 35px;
+    color: orange;
+}
+
+nav ul li {
+    list-style-type: none;
+    display: inline-block;
+    margin: 0px 20px;
+}
+
+nav ul li a {
+    color: white;
+    position: relative;
+}
+
+nav ul li a::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    display: inline-block;
+    width: 0%;
+    height: 4px;
+    background-color: orangered;
+    transition: 0.3s all;
+}
+
+nav ul li a:hover::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    display: inline-block;
+    width: 100%;
+    height: 4px;
+    background-color: orangered;
+}
+
+.tugma {
+    margin-right: 25px;
+    width: 120px;
+    background-color: orangered;
+    color: white;
+    border-radius: 10px;
+}
+
+.tugma:active {
+    background-color: cornflowerblue;
+    transition: 0.2s;
+}
+
+.matn {
+    margin-top: 130px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    color: white;
+    font-size: 60px;
+}
+
+.suz {
+    justify-content: center;
+    align-items: center; 
+    display: flex;
+    color: white;
+    font-size: 20px;
+}
+
+.pastga {
+    justify-content: center;
+    align-items: center; 
+    display: flex;
+    color: white;
+    font-size: 20px;
+    margin-top: 80px;  
+}
+
+.suz2 {
+    margin-top: 200px;
+    justify-content: center;
+    align-items: center; 
+    display: flex;
+    color: white;
+    font-size: 30px; 
+}
+
+.mashina {
+    margin-left: 80px;
+    width: 200px;
+    height: 350px;
+    background-color: black;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: 200%;
+    margin-bottom: 30px;
+}
+.mashina img {
+    width: 200px;
+    height: 150px;
+    border-radius: 20px;
+}
+.mashina p {
+    margin: 10px;
+}
+
+.mashina2 {
+    margin-left: 100px;
+    width: 200px;
+    height: 350px;
+    background-color: black;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: 200%;
+    margin-bottom: 30px;
+    transform: translate(270px, -380px);
+}
+
+.mashina2 img {
+    width: 200px;
+    height: 150px;
+    border-radius: 20px;
+}
+
+.mashina2 p {
+    margin: 10px;
+}
+
+.mashina3 {
+    margin-left: 100px;
+    width: 200px;
+    height: 350px;
+    background-color: black;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: 200%;
+    margin-bottom: 30px;
+    transform: translate(270px, -380px);
+    margin-left: 400px;     
+    margin-top: -380px;
+}
+
+.mashina3 img {
+    width: 200px;
+    height: 150px;
+    border-radius: 20px;
+}
+
+.mashina3 p {
+    margin: 10px;
+}
+
+.mashina4 {
+    margin-left: 100px;
+    width: 200px;
+    height: 350px;
+    background-color: black;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: 200%;
+    margin-bottom: 30px;
+    transform: translate(270px, -380px);
+    margin-left: 700px;     
+    margin-top: -380px;
+}
+
+.mashina4 img {
+    width: 200px;
+    height: 150px;
+    border-radius: 20px;
+}
+
+.mashina4 p {
+   margin: 10px; 
+}
+
+.mashina5 {
+    margin-left: 100px;
+    width: 200px;
+    height: 350px;
+    background-color: black;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: 200%;
+    margin-bottom: 30px;
+    transform: translate(270px, -380px);
+    margin-left: 1000px;     
+    margin-top: -380px;
+}
+
+.mashina5 img {
+    width: 200px;
+    height: 150px;
+    border-radius: 20px;
+}
+
+.mashina p {
+    margin: 10px;
+}
+
+.mashina6 {
+    margin-left: 100px;
+    width: 200px;
+    height: 350px;
+    background-color: black;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: 200%;
+    margin-bottom: 30px;
+    transform: translate(270px, -380px);
+    margin-left: 1300px;     
+    margin-top: -380px;
+}
+
+.mashina6 img {
+    width: 200px;
+    height: 150px;
+    border-radius: 20px;
+}
+
+.mashina6 p {
+    margin: 10px;
+}
